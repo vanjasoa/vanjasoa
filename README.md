@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/vanjasoa-andriarinoro"><img src="https://img.shields.io/badge/LinkedIn-Vanjasoa%20Andriarinoro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:vanjasoa@gmail.com"><img src="https://img.shields.io/badge/Email-vanjasoa@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Localisation-Antananarivo%2C%20Madagascar-2E86AB?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
@@ -146,9 +145,7 @@ Architectures d'agents IA (RAG, Retrieval, System Prompts) · Déploiement de mo
 ## 📫 Me contacter
 
 <p align="center">
-  <a href="mailto:vanjasoa@gmail.com"><img src="https://img.shields.io/badge/Email-vanjasoa@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/vanjasoa-andriarinoro"><img src="https://img.shields.io/badge/LinkedIn-Vanjasoa%20Andriarinoro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Téléphone-%2B261%2038%2093%20753%2055-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </p>
 
 <p align="center"><em>« Sécuriser, automatiser, industrialiser — au service de la performance et de la fiabilité. »</em></p>
